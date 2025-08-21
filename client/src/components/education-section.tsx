@@ -77,7 +77,7 @@ const EducationSection = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <a
-              href="DRIVE_LINK" // <-- PASTE YOUR COPIED LINK HERE
+              href="https://drive.google.com/drive/folders/1NztO-o5eV9BhufPyNu0d9IflSNDUmA-d?usp=sharing"
               target="_blank" // Opens the link in a new tab
               rel="noopener noreferrer" // Security best practice for external links
               className="inline-flex items-center gap-3 bg-blue-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-300 shadow-md"

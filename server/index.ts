@@ -4,15 +4,21 @@ import fs from "fs";
 import path from "path";
 import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
+import cors from "cors";
+
+const app = express(); // Create express app
+
+app.use(cors({
+  origin: "*", // or specific domain: "https://<your-frontend-domain>"
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 // Ensure upload directory exists
 const uploadDir = path.join(process.cwd(), "uploads");
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir);
 }
-
-// Create express app
-const app = express();
 
 // Middleware for parsing JSON and URL-encoded data
 app.use(express.json());
@@ -70,9 +76,7 @@ app.use((req, res, next) => {
   // Start server
   const port = parseInt(process.env.PORT || "5000", 10);
   
-  // v-- THE CHANGE IS HERE --v
   server.listen(port, "0.0.0.0", () => {
     log(`✅ Server listening on port ${port}`);
   });
-  // ^-- THE CHANGE IS HERE --^
 })();

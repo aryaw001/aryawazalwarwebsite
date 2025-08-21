@@ -57,28 +57,31 @@ export const portfolioData = {
   projects: [
   {
     title: "Soldier Health Monitoring System",
-    image: "/images/soldier-project.png", // <-- Add this line
+    image: "/images/soldier-project.png",
     description: "Built GIS map for air, water, and noise pollution visualization...",
     technologies: ["Python", "SQL", "Data Visualization", "ETL", "Leaflet.js", "Web Dev", "Object Detection"],
     category: "Data Science",
+    github: "GITHUB_LINK_FOR_SOLDIER_PROJECT",
     color: "from-orange-400 to-red-500",
     link: "https://drive.google.com/file/d/1I4ZbU2Gg-01bkCIRZDqZ_j5jr9hzKlW0/view?usp=sharing"
   },
   {
     title: "ENVIROAI – AI Enabled Pollution Monitoring",
-    image: "/images/enviroai-project.png", // <-- Add this line
+    image: "/images/enviroai-project.png",
     description: "Developed an interactive map using Leaflet.js to display air, noise, and water pollution...",
     technologies: ["Python", "SQL", "GIS Mapping", "Leaflet.js", "Web Dev", "Object Detection"],
     category: "Environmental Tech",
+    github: "https://github.com/aryaw001/EnviroAI",
     color: "from-amber-400 to-orange-500",
     link: "https://drive.google.com/drive/folders/1JWfayS9x1TA6b9HaNHFtj86ja6C6hzF9?usp=drive_link"
   },
   {
     title: "SHL AI Product Design Webapp",
-    image: "/images/shl-ai-project.png", // <-- Add this line
+    image: "/images/shl-ai-project.png",
     description: "Developed a conversational AI tool to assist users in navigating SHL's product catalog...",
     technologies: ["AI/ML", "Web Development", "UI/UX", "Conversational AI"],
     category: "AI/ML",
+    github: "https://github.com/aryaw001/SHL",
     color: "from-yellow-400 to-red-500",
     link: "https://slsassesmentrecomendation.tiiny.site/"
   }
@@ -86,7 +89,7 @@ export const portfolioData = {
   education: [
   {
     degree: "Bachelor of Technology",
-    image: "/images/pccoe-logo.png", // <-- Add this line
+    image: "/images/pccoe-logo.png",
     field: "Electronics & Telecommunication",
     institution: "Pimpri Chinchwad College of Engineering",
     duration: "2022 – 2026",
@@ -95,8 +98,8 @@ export const portfolioData = {
   },
   {
     degree: "Higher Secondary Certificate",
-    image: "/images/college-logo.png", // <-- Add this line
-    field: "Science Stream",
+    image: "/images/college-logo.png",
+    field: "Science Stream (Computer Science)",
     institution: "Maharashtra HSC Board",
     duration: "2020-2022",
     grade: "88.50%",
@@ -104,7 +107,7 @@ export const portfolioData = {
   },
   {
     degree: "Secondary School Certificate",
-    image: "/images/school-logo.png", // <-- Add this line
+    image: "/images/school-logo.png",
     field: "All Subjects",
     institution: "CBSE Board",
     duration: "2019-2020",
